@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Generated files
+chroma_db/
+__pycache__/
+.venv/
+
+# Private documents
+data/
+*.pdf
